@@ -1,5 +1,9 @@
 :zap:**[Dev Study](https://github.com/jenix21/dev_study/issues)** :gem:[CppNote](https://github.com/jenix21/CppNote/issues) 😹 [insane rusty](https://github.com/jenix21/rust_study/wiki/insane-rusty) :dog2: [im.real.dev](https://github.com/jenix21/ImRealDev/wiki) :rage1: [REMIND](https://github.com/jenix21/jenix21.github.io/wiki/%EC%83%9D%EA%B0%81) :computer: [PL 강의](http://ropas.snu.ac.kr/~kwang/4190.310/mooc/) :elephant: [Elm 강좌정리](http://haruair.com/blog/3034) :1st_place_medal: [blog](https://jenix21.github.io/) 🔢 [선형대수 강좌](https://www.youtube.com/playlist?list=PLSN_PltQeOyjDGSghAf92VhdMBeaLZWR3) 🔥 [chromium_doc](https://github.com/jenix21/chromium_doc) 🖖 [vulkan_study](https://github.com/jenix21/vulkan_study)
 
+* latest issues
+  * https://github.com/jenix21/dev_study/issues/65
+  * https://github.com/jenix21/CppNote/issues/14
+
 *Cheatsheet* - [Mac](https://github.com/jenix21/jenix21.github.io/wiki/Mac-cheatsheet)
 
 > "한가지 이상의 방법으로 배우기전까지 우린 어떤것도 제대로 이해할 수 없다."
