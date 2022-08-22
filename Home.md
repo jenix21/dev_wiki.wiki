@@ -1,7 +1,7 @@
 ## Recently
 - 🦀 **[FE](https://github.com/jenix21/FE/issues)** - 🖌️ **[LearnCSS](https://github.com/jenix21/learncss/issues)**
 - ✌️ **[CppTemplate](https://github.com/jenix21/CppTemplate/issues)** - :gem:**[CppNote](https://github.com/jenix21/CppNote/issues)**
-- :zap: **[Chromium](https://github.com/jenix21/dev_study/issues)**
+- :zap: **[Chromium Compositor](https://github.com/jenix21/dev_study/issues)**
 - 🔥 **[LearnRust](https://github.com/jenix21/learnrust.rs/issues)**
 - 🔈 **[English](https://github.com/jenix21/English/issues)**
 
