@@ -1,4 +1,5 @@
 ## Recently
+- 💰 **[wealth](https://github.com/jenix21/wealth/issues)**
 - 🦀 **[FE](https://github.com/jenix21/FE/issues)** - 🖌️ **[LearnCSS](https://github.com/jenix21/learncss/issues)**
 - ✌️ **[CppTemplate](https://github.com/jenix21/CppTemplate/issues)** - :gem:**[CppNote](https://github.com/jenix21/CppNote/issues)**
 - :zap: **[Chromium Compositor](https://github.com/jenix21/dev_study/issues)**
