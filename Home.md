@@ -1,4 +1,5 @@
 ## Recently
+- 📖 **[Books](https://github.com/jenix21/Books/issues)**
 - 💰 **[Wealth](https://github.com/jenix21/wealth/issues)**
 - 💰 **[MoneyTree.Stock.Coin](https://github.com/jenix21/moneytree_stock_coin/issues)**
 - 🦀 **[FE](https://github.com/jenix21/FE/issues)** - 🖌️ **[LearnCSS](https://github.com/jenix21/learncss/issues)**
