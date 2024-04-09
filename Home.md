@@ -1,4 +1,5 @@
 ## Recently
+- 💵 **[Rules for Investment](https://github.com/jenix21/dev_wiki/wiki/Rules-for-investment)**
 - 📖 **[Books](https://github.com/jenix21/Books/issues)**
 - 💰 **[Wealth](https://github.com/jenix21/wealth/issues)**
 - 💰 **[MoneyTree.Stock.Coin](https://github.com/jenix21/moneytree_stock_coin/issues)**
