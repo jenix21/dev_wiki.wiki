@@ -1,6 +1,6 @@
 ## Rich
 - 💰 **[Wealth](https://github.com/jenix21/wealth/issues)**
-- 💵 **[DailyRichNote](https://github.com/jenix21/DailyRichNote/issues)
+- 💵 **[DailyRichNote](https://github.com/jenix21/DailyRichNote/issues)**
 - 📖 **[Books](https://github.com/jenix21/Books/issues)**
 
 ## Recently
